@@ -1,0 +1,138 @@
+* {
+    padding:0;
+    margin: 0;
+    box-sizing: border-box;
+}
+#main{
+
+}
+
+#header{
+    
+}
+.top-banner{
+    background: #ffeeaa url(/hn12ngaydem/assets/img/tải\ xuống.jpg) no-repeat center center;
+    background-size: cover;
+    height: 200px;
+    overflow: hidden;
+    border-bottom: 2px solid #d71920;
+    position: relative;
+    background-position:center ;
+    display: flex;
+    
+}
+.hn-logo{
+    display: flex;
+    align-items: center;
+    margin-top: 10px;
+    padding-left: 120px;
+}
+
+.hn-container {
+    align-items: center;
+    margin: 25px 10px;
+}
+.hn-fonttext {
+    padding: 11px 0 11px 10px;
+}
+h1.headline {
+    margin: 0px 0px 5px;
+    color: #d71920;
+    font-size: 28px;
+    font-weight: 600;
+    font-family:"Cinzel Decorative", serif;
+    
+}
+p.title{
+    color: #d71920;
+    font-size: 29px;
+    margin: 0;
+    font-weight: 600;
+    font-family: "Cinzel Decorative", serif;
+    text-align: center;
+}
+
+
+.header-wrapper {
+    width: 100%;
+    background-color: #d71920;
+    box-shadow: 0px 2px 5px rgba(0,0,0,0.15);
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.nav-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+.nav-item {
+    position: relative; /* Gốc tọa độ cho menu con */
+}
+
+.nav-item a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 15px 18px;
+    font-size: 14px;
+    font-family: Arial, sans-serif;
+}
+
+.nav-item a:hover {
+    background-color: #C10E13;
+}
+
+/* --- PHẦN MENU THẢ XUỐNG (DROPDOWN) --- */
+
+.dropdown-menu {
+    display: none;           /* Mặc định ẩn đi */
+    position: absolute;      /* Nằm đè lên nội dung phía dưới */
+    top: 100%;               /* Hiển thị ngay sát mép dưới của thanh đỏ */
+    left: 0;
+    background-color: white; /* Nền trắng như trong ảnh */
+    min-width: 280px;        /* Độ rộng tối thiểu cho menu con */
+    list-style: none;
+    padding: 10px 0;
+    margin: 0;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15); /* Tạo bóng đổ */
+    z-index: 999;            /* Đảm bảo luôn nằm trên cùng */
+    border-radius: 0 0 4px 4px;
+}
+
+.dropdown-menu li a {
+    color: #333;             /* Chữ màu đen/xám đậm */
+    padding: 10px 20px;
+    font-weight: normal;     /* Chữ không cần đậm như menu chính */
+    text-align: left;
+}
+
+/* Hiệu ứng khi hover vào từng mục trong menu con */
+.dropdown-menu li a:hover {
+    background-color: #f5f5f5;
+    color: var(--primary-red); /* Đổi màu chữ sang đỏ khi hover */
+}
+
+/* HIỂN THỊ KHI DI CHUỘT VÀO */
+.nav-item.dropdown:hover .dropdown-menu {
+    display: block;
+}
+
+#slider{
+
+}
+
+
+#content{
+
+}
+
+#footer{
+
+}
